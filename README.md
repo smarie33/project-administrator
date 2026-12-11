@@ -1,1 +1,1 @@
-# Welcome to your Dyad app
+# Task Manager with lots of features
