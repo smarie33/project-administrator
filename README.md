@@ -1,1 +1,11 @@
-# Task Manager with lots of features
+# Project Manager with lots of features
+ - list of items with descriptions, tags. notes and comments
+ - assign items
+ - image gallery
+ - tags
+ - wiki area
+ - profile area
+ - admin area
+ - roles
+ - time tracker
+ - payroll area TBD
