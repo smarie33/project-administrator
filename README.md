@@ -1,4 +1,4 @@
-# Project Manager with lots of features
+# Project Administrator with lots of features
  - list of items with descriptions, tags. notes and comments
  - assign items
  - image gallery
